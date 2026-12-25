@@ -56,3 +56,7 @@ El CSV empieza con `time_s,thrust_n` o `tiempo_s,empuje_n` (segundos y newtons).
 Los resultados son estimaciones para comparar diseños: no garantizan el comportamiento de un vuelo real ni sustituyen las medidas de seguridad. El resumen supone un ascenso vertical desde el nivel del mar, y no se simulan paracaídas.
 
 Más detalles en [docs/PROJECT.md](docs/PROJECT.md).
+
+## Licencia
+
+[MIT](LICENSE).
