@@ -34,6 +34,16 @@ python3 -m venv .venv
 
 El CSV empieza con `time_s,thrust_n` o `tiempo_s,empuje_n` (segundos y newtons). `data/ejemplo_sintetico.csv` es una curva inventada.
 
+## Ejecutable
+
+`rocket-sim.spec` construye un ejecutable de un solo archivo con [PyInstaller](https://pyinstaller.org) (probado con la 6.22.3). Solo funciona en el sistema donde se construye: para Windows o macOS hay que construirlo allí.
+
+```bash
+.venv/bin/python -m pip install pyinstaller
+.venv/bin/pyinstaller --noconfirm rocket-sim.spec
+dist/rocket-sim                                             # mismas opciones que main.py
+```
+
 ## Pruebas
 
 ```bash
