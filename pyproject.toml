@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocket-sim"
+version = "0.1.0"
+description = "Simulador del ascenso vertical de cohetes de agua y de combustible sólido."
+requires-python = ">=3.14"
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.18.1",
+    "matplotlib==3.10.8",
+]
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["simulation", "propulsion", "visualization", "interface"]
+
+[tool.setuptools.package-data]
+propulsion = ["*.json"]

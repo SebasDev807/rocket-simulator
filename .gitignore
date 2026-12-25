@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Empaquetado (pip install .)
+build/
+dist/
+*.egg-info/
+
+# Gráficas generadas con --guardar en la raíz
+/*.png
+
+# Editor: solo se comparte la configuración de depuración
+.vscode/*
+!.vscode/launch.json
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
